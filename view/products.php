@@ -112,10 +112,12 @@ ob_start();
                     $chalkOptions = [
                         'none' => 'none',
                         '500g_chalk' => '500g Chalk',
+                        '500g_chalk(bag)' => '500g Chalk (Bag)',
                         '600g_chalk' => '600g Chalk',
                         '800ml_liquid' => '800ml Liquid',
                         '1kg_chalk' => '1kg Chalk',
                         '400g_chalk' => '400g Chalk',
+                        '400ml_liquid' => '400ml Liquid',
                         '200g_ball' => '200g Ball',
                         '20g_tablet' => '20g Tablet',
                         '200g_chalk' => '200g Chalk'
