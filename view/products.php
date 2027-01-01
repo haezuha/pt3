@@ -60,7 +60,7 @@ ob_start();
                 <div class="col-md-3">
                 <label for="brand" class="form-label">Brand <span class="text-danger" aria-hidden="true">*</span></label>
                 <?php
-                $brands = ['Cervelo', 'Geometric', 'Tecc', 'Nosh'];
+                $brands = ['Larafit', 'King', 'Mass', 'Rogue'];
                 $selectedBrand = $aproduct['fld_product_brand'] ?? '';
                 ?>
                 <select name="product_brand" id="brand" class="form-select" required>
